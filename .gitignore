@@ -1,0 +1,18 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+config.local.php
+backend/php-api/config.local.php
+
+# Local databases, uploaded content, and dependencies
+backend/data/*.sqlite
+backend/data/*.db
+backend/uploads/
+node_modules/
+backend/node_modules/
+
+# Office lock files and screenshots that may contain account information
+~$*.docx
+Screenshot*.png
+Screenshot*.jpg

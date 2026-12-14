@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#163c36" />
+    <title>Foundly — Campus Lost &amp; Found</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="auth.css" />
+  </head>
+  <body>
+    <div class="landing-page" id="landingPage">
+      <header class="landing-header">
+        <a class="brand landing-brand" href="#landingTop" aria-label="Foundly home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 28s-9.5-8.4-9.5-15.6a9.5 9.5 0 1 1 19 0C25.5 19.6 16 28 16 28Z"/><path d="M16 20s-5-2.9-5-6.1c0-2.4 3.1-3.1 5-.8 1.9-2.3 5-1.6 5 .8 0 3.2-5 6.1-5 6.1Z"/></svg></span>
+          <span class="brand-copy"><strong>foundly</strong><small>CAMPUS LOST &amp; FOUND</small></span>
+        </a>
+        <nav class="landing-nav" aria-label="Landing page navigation">
+          <a href="#how-it-works">How it works</a>
+          <a href="#recent-items">Found items</a>
+          <a href="#landing-footer">About</a>
+        </nav>
+        <div class="landing-actions"><button class="landing-login" data-enter="signin">Sign in</button><button class="button button-dark" data-enter="signup">Get started <span>→</span></button></div>
+      </header>
+
+      <main id="landingTop">
+        <section class="landing-hero">
+          <div class="landing-hero-copy">
+            <p class="landing-eyebrow"><span></span> A LITTLE MORE FOUND, A LITTLE LESS LOST</p>
+            <h1>Lost something?<br />Let’s bring it <em>back.</em></h1>
+            <p class="landing-lede">A calmer, easier way to reconnect campus belongings with the people who miss them. Search found items or let the community know what’s lost.</p>
+            <div class="landing-hero-actions"><button class="button button-dark button-large" data-enter="browse">Explore found items <span>→</span></button><button class="button button-light button-large" data-enter="report">＋ Report an item</button></div>
+            <div class="landing-trust"><p><span>Every report gives a lost item a better chance of finding its way home.</span></p></div>
+          </div>
+          <div class="landing-hero-art" aria-label="Illustration of a found key and campus card">
+            <div class="landing-orbit orbit-a"></div><div class="landing-orbit orbit-b"></div>
+            <div class="landing-art-label label-top"><span>✦</span> A NEW LEAD, JUST IN</div>
+            <div class="landing-object object-card"><span class="object-chip"></span><span class="object-copy-lines"></span><b>F</b></div>
+            <div class="landing-object object-key">🔑</div>
+            <div class="landing-art-label label-bottom"><span>✓</span> Returned with care</div>
+            <span class="landing-art-spark spark-a">✳</span><span class="landing-art-spark spark-b">✦</span>
+          </div>
+        </section>
+
+        <section class="landing-values" aria-label="What Foundly does">
+          <div><span class="value-icon">⌕</span><p><strong>One place to search</strong><small>Browse items turned in around campus.</small></p></div>
+          <div><span class="value-icon value-peach">✳</span><p><strong>Helpful match suggestions</strong><small>Image matching can surface useful leads.</small></p></div>
+          <div><span class="value-icon value-lilac">♡</span><p><strong>A thoughtful return process</strong><small>Campus staff review claims before pickup.</small></p></div>
+        </section>
+
+        <section class="landing-how" id="how-it-works">
+          <div class="landing-section-intro"><p class="landing-eyebrow">SIMPLE BY DESIGN</p><h2>From “lost” to<br /><em>“found you.”</em></h2><p>Small steps can make a big difference when something important goes missing.</p><button class="text-button" data-enter="home">See how it works <span>→</span></button></div>
+          <div class="how-steps">
+            <article class="how-step"><span class="step-number">01</span><div class="step-icon step-green">⌕</div><h3>Tell us what’s missing</h3><p>Share the basics about your item and where you last saw it.</p></article>
+            <article class="how-step"><span class="step-number">02</span><div class="step-icon step-peach">✦</div><h3>Get a helpful lead</h3><p>Search listings and review possible matches suggested from item details and images.</p></article>
+            <article class="how-step"><span class="step-number">03</span><div class="step-icon step-lilac">♡</div><h3>Reconnect, safely</h3><p>Campus staff verify a claim and help arrange a supervised pickup.</p></article>
+            <p class="ai-note"><span>✦</span> Match suggestions are just a starting point. A person always reviews ownership before an item is returned.</p>
+          </div>
+        </section>
+
+        <section class="landing-recent" id="recent-items">
+          <div class="landing-recent-heading"><div><p class="landing-eyebrow">A FEW FRESH LEADS</p><h2>Recently found items</h2><p>Take a look. What you’re looking for might already be here.</p></div><button class="link-button" data-enter="browse">Browse all items <span>→</span></button></div>
+          <div class="landing-preview-grid">
+            <article class="preview-item"><div class="preview-art preview-blue"><svg class="preview-illustration bottle-sketch" viewBox="0 0 90 100" role="img" aria-label="Illustration of a blue water bottle"><defs><linearGradient id="bottleBody" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#c4e0df"/><stop offset=".52" stop-color="#7fb5b4"/><stop offset="1" stop-color="#4d8586"/></linearGradient></defs><path class="sketch-shadow" d="M22 34c1-7 8-10 13-12l1-9h18l1 9c7 3 13 7 14 14l4 44c1 8-5 13-13 14H34c-8 0-13-5-12-13z"/><path class="bottle-shape" d="M29 31c1-4 7-7 12-9l1-10h16l1 10c6 2 11 5 12 10l4 48c.7 7-4 11-11 12H36c-7 0-11-4-10-11z"/><path class="bottle-cap" d="M39 8h22v8c0 2-2 3-4 3H43c-2 0-4-1-4-3z"/><path class="bottle-highlight" d="M34 36c-2 12-2 26 0 38"/><path class="bottle-label" d="M29 53c13 3 27 3 42-1l1 17c-14 4-29 4-41 1z"/><path class="leaf-line" d="M48 62c3-7 9-8 13-7-1 6-5 10-13 10m0-1c-2-4-5-6-9-6"/><path class="bottle-base" d="M32 83c11 3 24 3 37 0"/></svg><b>FOUND TODAY</b></div><div class="preview-copy"><strong>Blue water bottle</strong><small>Library · 2nd floor</small><small class="preview-code">Item code: FD-2026-000001</small></div><span class="preview-arrow">↗</span></article>
+            <article class="preview-item"><div class="preview-art preview-sand"><svg class="preview-illustration earbuds-sketch" viewBox="0 0 100 90" role="img" aria-label="Illustration of a wireless earbud case"><ellipse cx="50" cy="73" rx="31" ry="7" fill="#536052" opacity=".13"/><path class="case-shell" d="M20 42c0-9 7-16 16-16h28c9 0 16 7 16 16v20c0 8-6 13-14 13H34c-8 0-14-5-14-13z"/><path class="case-top" d="M20 43c0-9 7-16 16-16h28c9 0 16 7 16 16v3H20z"/><path class="case-seam" d="M21 47h58"/><path class="case-light" d="M48 65h4"/><path class="bud-left" d="M34 18c0-5 4-9 9-9s9 4 9 9v8h-6v-7a3 3 0 0 0-6 0v3h-6z"/><path class="bud-right" d="M56 18c0-5 4-9 9-9s9 4 9 9v7h-6v-6a3 3 0 0 0-6 0v5h-6z"/></svg><b>FOUND TODAY</b></div><div class="preview-copy"><strong>Wireless earbuds</strong><small>CCS Building · Room 204</small><small class="preview-code">Item code: FD-2026-000002</small></div><span class="preview-arrow">↗</span></article>
+            <article class="preview-item"><div class="preview-art preview-rose"><svg class="preview-illustration id-sketch" viewBox="0 0 110 82" role="img" aria-label="Illustration of a fictional campus ID card"><path class="id-card-shadow" d="M18 14h70c5 0 8 4 8 8v42c0 5-3 8-8 8H18c-5 0-8-3-8-8V22c0-5 3-8 8-8z"/><path class="id-card-base" d="M19 10h70c5 0 8 3 8 8v42c0 5-3 8-8 8H19c-5 0-8-3-8-8V18c0-5 3-8 8-8z"/><path class="id-card-band" d="M11 18c0-5 3-8 8-8h70c5 0 8 3 8 8v7H11z"/><circle class="portrait-bg" cx="34" cy="43" r="13"/><circle class="portrait-head" cx="34" cy="39" r="5"/><path class="portrait-body" d="M24 53c1-6 5-9 10-9s9 3 10 9"/><path class="id-line long" d="M55 37h26"/><path class="id-line medium" d="M55 45h20"/><path class="id-line short" d="M55 53h14"/><circle class="id-seal" cx="82" cy="56" r="5"/><path class="id-seal-mark" d="m80 56 1.5 1.5L84 54"/><path class="id-hole" d="M42 10v-3h24v3"/></svg><b>FOUND YESTERDAY</b></div><div class="preview-copy"><strong>Student ID card</strong><small>Main canteen</small><small class="preview-code">Item code: FD-2026-000003</small></div><span class="preview-arrow">↗</span></article>
+          </div>
+          <p class="sample-note">Sample listings shown in this preview.</p>
+        </section>
+
+        <section class="landing-cta"><div class="cta-decoration">✦</div><p class="landing-eyebrow">YOUR NEXT STEP IS A SMALL ONE</p><h2>Let’s get it back<br />to where it <em>belongs.</em></h2><p>Search what’s been found or add a report to help the right person find it.</p><div class="landing-hero-actions"><button class="button button-white button-large" data-enter="browse">Browse found items <span>→</span></button><button class="button button-cta-outline button-large" data-enter="report">＋ Report an item</button></div></section>
+      </main>
+
+      <footer class="landing-footer" id="landing-footer"><a class="brand landing-brand" href="#landingTop"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M16 28s-9.5-8.4-9.5-15.6a9.5 9.5 0 1 1 19 0C25.5 19.6 16 28 16 28Z"/><path d="M16 20s-5-2.9-5-6.1c0-2.4 3.1-3.1 5-.8 1.9-2.3 5-1.6 5 .8 0 3.2-5 6.1-5 6.1Z"/></svg></span><span class="brand-copy"><strong>foundly</strong><small>CAMPUS LOST &amp; FOUND</small></span></a><p>Made with care for the campus community.</p><span>© 2026 Foundly Campus</span></footer>
+    </div>
+
+    <section class="auth-page workspace-hidden" id="authPage">
+      <header class="auth-header"><a class="brand landing-brand" href="#landingTop" data-back-landing aria-label="Back to Foundly home"><span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M16 28s-9.5-8.4-9.5-15.6a9.5 9.5 0 1 1 19 0C25.5 19.6 16 28 16 28Z"/><path d="M16 20s-5-2.9-5-6.1c0-2.4 3.1-3.1 5-.8 1.9-2.3 5-1.6 5 .8 0 3.2-5 6.1-5 6.1Z"/></svg></span><span class="brand-copy"><strong>foundly</strong><small>CAMPUS LOST &amp; FOUND</small></span></a><button class="auth-back" data-back-landing>← <span>Back to home</span></button></header>
+      <main class="auth-layout">
+        <section class="auth-card" aria-live="polite">
+          <div class="auth-tabs" role="tablist" aria-label="Account access"><button class="auth-tab active" data-auth-mode="signin" role="tab">Sign in</button><button class="auth-tab" data-auth-mode="signup" role="tab">Create account</button></div>
+          <div id="authFormRoot"></div>
+          <div class="auth-privacy-short"><span>♧</span><p>Your details stay private and are only used to help return belongings. <a href="#privacy-notice" data-privacy>Read the privacy notice</a></p></div>
+        </section>
+        <aside class="auth-side"><div class="auth-side-glow"></div><div class="auth-side-art"><div class="auth-side-card"><span></span><b></b><i></i></div><div class="auth-side-heart">♡</div><div class="auth-side-loop"></div></div><p class="landing-eyebrow">A CAMPUS THAT CARES</p><h1>Good things<br />find their way <em>back.</em></h1><p class="auth-side-copy">A little detail, a helpful lead, and a community ready to help. We’ll take it one step at a time.</p><div class="auth-side-note"><span>✦</span> Possible matches are suggestions. Campus staff verify every claim before pickup.</div></aside>
+      </main>
+      <footer class="auth-footer"><span>© 2026 Foundly Campus</span><a href="#privacy-notice" data-privacy>Privacy notice</a><span class="auth-preview-note">Account details are stored in the connected development database.</span></footer>
+    </section>
+
+    <div class="app-shell workspace-hidden" id="appWorkspace">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#appWorkspace" aria-label="Foundly home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 28s-9.5-8.4-9.5-15.6a9.5 9.5 0 1 1 19 0C25.5 19.6 16 28 16 28Z"/><path d="M16 20s-5-2.9-5-6.1c0-2.4 3.1-3.1 5-.8 1.9-2.3 5-1.6 5 .8 0 3.2-5 6.1-5 6.1Z"/></svg></span>
+          <span class="brand-copy"><strong>foundly</strong><small>CAMPUS LOST &amp; FOUND</small></span>
+        </a>
+
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span><span>Overview</span></button>
+          <button class="nav-link" data-view="browse"><span class="nav-icon">⌕</span><span>Browse found items</span><span class="nav-count">12</span></button>
+          <button class="nav-link" data-view="reports"><span class="nav-icon">▤</span><span>My reports</span></button>
+          <button class="nav-link" data-view="claims"><span class="nav-icon">◇</span><span>My claims</span><span class="nav-dot"></span></button>
+          <button class="nav-link hidden" data-view="staff" id="staffNavLink"><span class="nav-icon">▣</span><span>Staff review</span></button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <div class="help-spark">✳</div>
+            <strong>Need a hand?</strong>
+            <p>Our campus team can help you find your way.</p>
+            <button class="text-button" id="helpButton">Contact support <span>↗</span></button>
+          </div>
+          <button class="profile-button" id="profileButton" type="button" aria-label="View signed-in account">
+            <span class="avatar" id="profileAvatar">?</span><span class="profile-text"><strong id="profileName">Sample visitor</strong><small id="profileEmail">Demo workspace</small></span><span class="profile-more" aria-hidden="true">⌄</span>
+          </button>
+          <button class="signout-button" id="signOutButton" type="button"><span aria-hidden="true">↪</span> Sign out</button>
+        </div>
+      </aside>
+
+      <main class="main-content" id="mainContent">
+        <header class="topbar">
+          <button class="mobile-menu icon-button" id="menuButton" aria-label="Open navigation">☰</button>
+          <div class="breadcrumbs"><span>Workspace</span><span class="crumb-sep">/</span><strong id="breadcrumbCurrent">Overview</strong></div>
+          <div class="topbar-actions">
+            <span class="demo-pill"><span></span> CAMPUS WORKSPACE</span>
+            <button class="icon-button notification-button" id="notificationButton" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i></i></button>
+            <button class="button button-dark top-report" id="topReportButton"><span>＋</span> Report an item</button>
+          </div>
+        </header>
+
+        <section class="page-view active" id="homeView">
+          <section class="welcome-row">
+            <div><p class="eyebrow"><span id="currentDate"></span> <span class="eyebrow-line"></span> EARIST CAMPUS</p><h1>Good morning, <span id="welcomeName">there</span> <span class="wave">✳</span></h1><p class="welcome-subtitle">A little lost? Let’s help you find your way back to it.</p></div>
+            <button class="button button-light report-secondary" id="welcomeReportButton"><span>＋</span> Report an item</button>
+          </section>
+
+          <section class="hero-card">
+            <div class="hero-copy"><span class="hero-kicker"><span class="sparkle">✦</span> YOUR CAMPUS, CONNECTED</span><h2>Lost something?<br /><em>It might be here.</em></h2><p>Search recently found items or tell us what you’re looking for. Your next lead could be one search away.</p>
+              <div class="search-bar"><span class="search-icon">⌕</span><input id="heroSearch" type="search" placeholder="Try “blue water bottle” or “ID card”" aria-label="Search found items" /><button id="searchButton">Search items <span>→</span></button></div>
+              <div class="popular-searches"><span>Popular:</span><button data-search="ID card">ID cards</button><button data-search="water bottle">Water bottles</button><button data-search="keys">Keys</button></div>
+            </div>
+            <div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-sticker sticker-star">✦</div><div class="art-sticker sticker-heart">♥</div><div class="art-card card-back"></div><div class="art-card card-front"><span class="card-chip"></span><span class="card-lines"></span><span class="card-mark">F</span></div><div class="art-loop"></div><div class="art-caption">A little help goes a long way <span>↗</span></div></div>
+          </section>
+
+          <section class="stats-grid" aria-label="Campus item statistics">
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">FOUND THIS WEEK</span><span class="stat-icon mint">⌕</span></div><div class="stat-value" id="statFoundThisWeek">—</div><p>Items added by the campus community</p><div class="mini-bars"><i style="height:35%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:64%"></i><i style="height:52%"></i><i style="height:78%"></i><i style="height:100%"></i></div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">HAPPILY REUNITED</span><span class="stat-icon peach">♡</span></div><div class="stat-value" id="statReturned">—</div><p>Belongings back with their people</p><div class="stat-illustration reunited-art"><span>↗</span><i>♡</i></div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">WAITING FOR AN OWNER</span><span class="stat-icon lavender">◷</span></div><div class="stat-value" id="statWaiting">—</div><p>New items waiting to be claimed</p><div class="stat-illustration waiting-art"><i>?</i><span>✦</span></div></article>
+          </section>
+
+          <section class="section-heading"><div><p class="eyebrow">A FRESH LEAD</p><h2>Recently found near you</h2></div><button class="link-button" data-open-view="browse">Browse all items <span>→</span></button></section>
+          <div class="filters-row"><div class="filter-tabs" role="tablist" aria-label="Item filters"><button class="filter-tab selected" data-filter="all">All items <span>12</span></button><button class="filter-tab" data-filter="suggested">Suggested for you <span class="filter-spark">✦</span></button><button class="filter-tab" data-filter="recent">Most recent</button></div><button class="filter-dropdown" id="categoryFilter">☷ <span>All categories</span><b>⌄</b></button></div>
+          <div class="item-grid" id="itemGrid"></div>
+          <div class="empty-state hidden" id="emptyState"><div class="empty-icon">⌕</div><h3>No items found</h3><p>Try another search or clear your filters.</p><button class="text-button" id="clearSearch">Clear search</button></div>
+          <div class="bottom-note"><span class="note-shield">✓</span><span><strong>Your privacy matters.</strong> Sensitive item details are only shared with our verified campus team.</span><button id="privacyButton">Learn more <span>→</span></button></div>
+          <footer class="footer"><span>© 2026 Foundly Campus</span><span>Made with care for the EARIST community <b>♥</b></span><button id="guidelinesButton">Community guidelines</button></footer>
+        </section>
+
+        <section class="page-view secondary-view" id="browseView"><div class="secondary-heading"><p class="eyebrow">CAMPUS INVENTORY</p><h1>Browse found items</h1><p>Take a look through the latest items turned in by the community.</p></div><div class="secondary-search"><span>⌕</span><input id="browseSearch" type="search" placeholder="Search by item, place, or category" /><button class="button button-dark" id="browseSearchButton">Search</button></div><div class="filter-tabs browse-filters"><button class="filter-tab selected" data-filter="all">All items</button><button class="filter-tab" data-filter="suggested">Suggested for you ✦</button><button class="filter-tab" data-filter="recent">Most recent</button></div><div class="item-grid" id="browseGrid"></div></section>
+        <section class="page-view secondary-view" id="reportsView"><div class="secondary-heading"><p class="eyebrow">YOUR ACTIVITY</p><h1>My reports</h1><p>Keep track of the items you’ve reported and any new leads.</p></div><div class="activity-card" id="reportsList"></div></section>
+        <section class="page-view secondary-view" id="claimsView"><div class="secondary-heading"><p class="eyebrow">YOUR ACTIVITY</p><h1>My claims</h1><p>Follow claim reviews and pickup arrangements in one place.</p></div><div class="activity-card" id="claimsList"></div></section>
+        <section class="page-view secondary-view" id="staffView"><div class="secondary-heading"><p class="eyebrow">AUTHORIZED STAFF</p><h1>Review queue</h1><p>Review reports and claims. Verify ownership in person before arranging pickup.</p></div><div class="staff-queue-grid"><section><h2>Reports</h2><div class="activity-card" id="staffReportsList"></div></section><section><h2>Claims</h2><div class="activity-card" id="staffClaimsList"></div></section></div></section>
+      </main>
+    </div>
+
+    <div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></section></div>
+    <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

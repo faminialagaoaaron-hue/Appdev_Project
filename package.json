@@ -1,0 +1,12 @@
+{
+  "name": "foundly-app",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "npm --prefix backend install --omit=dev",
+    "start": "npm --prefix backend run db:init && npm --prefix backend start"
+  }
+}
